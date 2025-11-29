@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Интернет-зависимость</title>
+    <style>
+        body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #2d3748;
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    color: #2d3748;
+    font-size: 2.8rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 40px;
+    line-height: 1.2;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+h2 {
+    color: #4a5568;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 50px 0 25px 0;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #e2e8f0;
+}
+
+h3 {
+    color: #4a5568;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin: 40px 0 20px 0;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #4a5568;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+ul {
+    margin: 25px 0;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 15px;
+    padding-left: 10px;
+    font-size: 1.1rem;
+    color: #4a5568;
+    position: relative;
+}
+
+li:before {
+    content: "•";
+    color: #667eea;
+    font-weight: bold;
+    font-size: 1.5rem;
+    position: absolute;
+    left: -15px;
+    top: -2px;
+}
+
+ul:first-of-type li {
+    background: #f7fafc;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border-left: 4px solid #e53e3e;
+    margin-bottom: 12px;
+}
+
+ul:last-of-type li {
+    background: #f0fff4;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border-left: 4px solid #38a169;
+    margin-bottom: 12px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 40px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    border: 5px solid white;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    body {
+        padding: 20px 10px;
+        font-size: 16px;
+    }
+    
+    .container {
+        padding: 30px 20px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.6rem;
+    }
+    
+    h3 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Анимации */
+.container {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+li {
+    transition: transform 0.2s ease;
+}
+
+li:hover {
+    transform: translateX(5px);
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Привет, снизу будет написано почему интернетная зависимость это плохо</h1>
+        <p>Интернет-зависимость – это навязчивая потребность быть онлайн, из-за которой страдает реальная жизнь.</p>
+        
+        <h2>Почему это плохо:</h2>
+        <ul>
+            <li>Потеря времени и продуктивности – важные дела откладываются</li>
+            <li>Ухудшение здоровья – бессонница, усталость, проблема со зрением и осанкой</li>
+            <li>Социальная изоляция – реальное общение заменяется виртуальным</li>
+            <li>Эмоциональные проблемы – тревожность, раздражительность, потеря мотивации</li>
+            <li>Формирование привычки – сложно самостоятельно контролировать время в сети</li>
+        </ul>
+        
+        <h3>Что делать</h3>
+        <ul>
+            <li>Осознать проблему и установить лимиты использования гаджетов</li>
+            <li>Найти хобби и интересы офлайн</li>
+            <li>Обратиться к специалисту при необходимости</li>
+        </ul>
+
+        <img src="https://24health.by/wp-content/uploads/2017/03/prichiny-internet-zavisimosti.jpg" alt="Визуализация интернет-зависимости">
+    </div>
+</body>
+</html>
